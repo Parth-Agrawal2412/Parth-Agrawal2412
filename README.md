@@ -3,7 +3,7 @@
 ### 🚀 About Me
 - 🔭 **Currently working on:** Building Games 🎮 in Roblox Studio and Programs in Python.
 - 🌱 **Currently learning:** Python, Gamedev in Roblox Studio.
-- 💭 **More about me:** My future plans are still changing, and I might figure them out by 10th or 12th grade. But for now, as a 9th-                grade student, my biggest goal is to create a successful game on Roblox.
+- 💭 **More about me:** My future plans are still changing, and I might figure them out by 10th or 12th grade. But for now, as a 9th grade student, my biggest goal is to create a successful game on Roblox.
 
 **But what does success mean to me?**
 
