@@ -8,35 +8,6 @@
 
 ---
 
-### 📌 Featured Repositories
-
-<!-- Project 1 -->
-
-* **[Knight on the Platform](https://github.com/Parth-Agrawal2412/knight_on_the_platform_Source_code))**: This repository contains the source code of my game 'Knight on the Platform', which is released on itch.io. You’ll be able to play the full game on itch.io..
-  * *Tech Stack:* `Godot 4.7`, `GDscript`, `2D Game Building`
-
-<br/>
-
-<!-- Project 2 -->
-
-* **[Basic Math Tools](https://github.com/Parth-Agrawal2412/Basic_Math_Tools)**: .
-  * *Tech Stack:* `Python`
-
-
-<!-- Project 3 -->
-
-* **[Basic Data Tools](https://github.com/Parth-Agrawal2412/Basic_Data_Tools))**: .
-  * *Tech Stack:* `Python`
-
-<br/>
-
-<!-- Project 4 -->
-
-* **[Mini Programs Kit](https://github.com/Parth-Agrawal2412/Mini_Programs_Kit)**: .
-  * *Tech Stack:* `Python`
-
-<br/>
----
 
 ### 🛠️ Tech Stack & Tools
 
