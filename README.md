@@ -5,11 +5,11 @@
 - 🌱 **Currently learning:** Python, Gamedev in Roblox Studio.
 - 💭 **More about me:** My future plans are still changing, and I might figure them out by 10th or 12th grade. But for now, as a 9th-                grade student, my biggest goal is to create a successful game on Roblox.
 
-            **But what does success mean to me?**
+**But what does success mean to me?**
 
-            -- It's not about getting billions of visits or earning millions of Robux. It's about creating a game that people genuinely enjoy and choose to play because they love it. For me, that's what makes a game successful.
+> It's not about getting billions of visits or earning millions of Robux. It's about creating a game that people genuinely enjoy and choose to play because they love it. For me, that's what makes a game successful.
 
-            I've been exploring development since 6th or 7th grade. Looking back, it's funny to think how long this journey has been!
+I've been exploring development since 6th or 7th grade. Looking back, it's funny to think how long this journey has been!
 - 📬 **How to reach me:** ✉ parthagraal2412@gmail.com 
 - ⚡ **Fun fact:**  My first programming experience was with visual block-based coding, and Scratch was my first game engine. Funny, right? 😂
 
@@ -59,6 +59,28 @@ A huge thank you to everyone who has guided, inspired, and supported me along my
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parth-Agrawal2412)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+
+---
+
+### A program from me
+
+```
+import random
+
+compliments = [
+    "You're amazing! 🌟",
+    "Keep shining! ✨",
+    "You're doing great! 💖",
+    "Believe in yourself! 🚀",
+    "You're one of a kind! ❤️",
+    "Never stop growing! 🌱"
+]
+
+print("🌈 Welcome to FeelBetter!")
+input("What's your name? ")
+
+print("\n💖 " + random.choice(compliments))
+```
 
 ---
 *Created with ❤️. Feel free to reach out or drop a star ⭐ if you like my work!*
