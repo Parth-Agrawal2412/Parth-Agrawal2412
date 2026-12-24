@@ -3,13 +3,13 @@
 ### 🚀 About Me
 - 🔭 **Currently working on:** Building Games 🎮 in Roblox Studio and Programs in Python.
 - 🌱 **Currently learning:** Python, Gamedev in Roblox Studio.
-- 💭 **More about me:** My future plans are still changing, and I might figure them out by 10th or 12th grade. But for now, as a 9th-grade student, my biggest goal is to create a successful game on Roblox.
+- 💭 **More about me:** My future plans are still changing, and I might figure them out by 10th or 12th grade. But for now, as a 9th-                grade student, my biggest goal is to create a successful game on Roblox.
 
-But what does success mean to me?
+            **But what does success mean to me?**
 
-It's not about getting billions of visits or earning millions of Robux. It's about creating a game that people genuinely enjoy and choose to play because they love it. For me, that's what makes a game successful.
+            -- It's not about getting billions of visits or earning millions of Robux. It's about creating a game that people genuinely enjoy and choose to play because they love it. For me, that's what makes a game successful.
 
-I've been exploring development since 6th or 7th grade. Looking back, it's funny to think how long this journey has been!
+            I've been exploring development since 6th or 7th grade. Looking back, it's funny to think how long this journey has been!
 - 📬 **How to reach me:** ✉ parthagraal2412@gmail.com 
 - ⚡ **Fun fact:**  My first programming experience was with visual block-based coding, and Scratch was my first game engine. Funny, right? 😂
 
