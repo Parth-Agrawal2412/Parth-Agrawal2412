@@ -1,8 +1,9 @@
 # Hi there, I'm Parth Agrawal 👋
 
 ### 🚀 About Me
-- 🔭 **Currently working on:** Building 2D Games 🎮 in Godot and Programs in Python.
-- 🌱 **Currently learning:** Python, Gamedev in Godot and Roblox Studio.
+- 🔭 **Currently working on:** Building Games 🎮 in Roblox Studio and Programs in Python.
+- 🌱 **Currently learning:** Python, Gamedev in Roblox Studio.
+- 💾 **More about me:** My future plans are always changing but I think I can final in like 10th or 12th maybe, but my current goal as of 9th class is to make a successful game on Roblox. For me a successful game is a game that liked by people and they play because they wanted it to play, successful game is not about getting billions of visits or earning millions of robux. It's all about make a game that people like. Btw the knowledge is over and I am also telling you that I have started these dev things in 6th or 7th class. Ohh that's weird 6th n 7th class.
 - 📬 **How to reach me:** ✉ parthagraal2412@gmail.com 
 - ⚡ **Fun fact:** My First Programming Language was officialy Building code blocks and First Game Engine is Scratch. That's Funny Right 😂
 
@@ -19,7 +20,6 @@
 [![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
 [![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
 
-#### **Frameworks & Libraries**
 
 #### **Tools & Databases**
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
