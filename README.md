@@ -10,30 +10,38 @@
 > It's not about getting billions of visits or earning millions of Robux. It's about creating a game that people genuinely enjoy and choose to play because they love it. For me, that's what makes a game successful.
 
 I've been exploring development since 6th or 7th grade. Looking back, it's funny to think how long this journey has been!
-- 📬 **How to reach me:** ✉ parthagraal2412@gmail.com 
+- 📬 **Email:** [Contact me](mailto:parthagrawal2412gmail.com)
 - ⚡ **Fun fact:**  My first programming experience was with visual block-based coding, and Scratch was my first game engine. Funny, right? 😂
 
 ---
 
 
+
 ### 🛠️ Tech Stack & Tools
 
-#### **Languages**
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+#### 💻 Programming Languages
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
 [![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
 
-
-#### **Tools & Databases**
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+#### 🎮 Game Development
 [![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?style=for-the-badge&logo=roblox&logoColor=white)](https://create.roblox.com/)
-[![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://desktop.github.com/)
+[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+
+#### ⚙️ Development Environment
+
+##### **IDE**
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+
+##### **AI Coding Assistant**
 [![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
+
+##### **Version Control**
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://desktop.github.com/)
+
+---
+
 ### 🎓 Special Thanks & Acknowledgments
 
 A huge thank you to everyone who has guided, inspired, and supported me along my learning journey:
@@ -41,7 +49,7 @@ A huge thank you to everyone who has guided, inspired, and supported me along my
 - 👨‍🏫 **To My Teachers & Professors:** Thank you for sharing your knowledge, sparking my curiosity, and building the foundation of my technical skills.
 - 👥 **To My Mentors & Peers:** Gratitude to all my classmates, mentors, and open-source contributors who offered advice, code reviews, and constant encouragement.
 - 💡 **To Community & Online Educators:** Thanks to the amazing creators, tutorial authors, and developers in the open-source community whose resources continue to make self-learning possible.
-    - -- 🙏 **Some Honorable Mentions** --
+    #### 🙏 Some Honorable Mentions
     - Learn Most Skills from *[CodeWithHarry](https://www.youtube.com/@CodeWithHarry)*
     - Learn Python from *[Ultimate Python Course - codewithharry](https://www.youtube.com/watch?v=UrsmFxEIp5k&t=17924s)*
     - Learn Godot Gamedev from *[Brackeys](https://www.youtube.com/@Brackeys)* and *[Heartbeast](https://www.youtube.com/@uheartbeast)*
